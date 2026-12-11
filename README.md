@@ -1,7 +1,7 @@
 
 ![image](https://github.com/Zedicia/Zedicia/blob/main/Assets/Banner.png)
 # About me
-Im a 23 y/o hobby programmer. Programmed for about 5 years with various languages.
+Im a 23 y/o hobby programmer. Programmed for about 9 years with various languages.
 #### Langs
 - c#
 - c++
